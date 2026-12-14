@@ -1,0 +1,7 @@
+{
+ "schemaVersion":1, "id":"hoplite_database", "version":"0.1.0",
+ "name":"Hoplite Database", "environment":"client",
+ "mixins":["hoplite_database.mixins.json"],
+ "entrypoints":{"client":["gg.pulsar.Database"]},
+ "depends":{"fabricloader":">=0.19.5","minecraft":"1.21.11","fabric-api":"*","java":">=21"}
+}

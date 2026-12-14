@@ -1,0 +1,13 @@
+Midas Sword|Gains power with kills and turns defeated players to gold.|- enchanted_golden_apple - quartz diamond_sword quartz - golden_apple -
+Artemis Bow|Tracking arrows help hit moving targets.|feather spyglass feather diamond bow diamond feather tnt feather
+Mjolnir|Calls down lightning.|crying_obsidian anvil crying_obsidian crying_obsidian diamond_axe crying_obsidian crying_obsidian magma_cream crying_obsidian
+Reaper Scythe|Drains health from enemies to heal you.|- player_head player_head - bone amethyst_shard bone - -
+Sonic Crossbow|Fires a sonic blast.|disc_fragment_5 echo_shard disc_fragment_5 diamond crossbow diamond disc_fragment_5 gunpowder disc_fragment_5
+Enderbow|Use arrows to teleport.|- ender_eye - diamond bow diamond - clock -
+Dragon Katana|A blade powered by dragon fire.|- fire_charge - obsidian diamond_sword obsidian - netherite_scrap -
+Pufferfish Cannon|Launches pufferfish as projectiles.|diamond pufferfish diamond iron_ingot pufferfish iron_ingot iron_ingot tnt iron_ingot
+Lich Staff|Uses frost magic.|diamond candle diamond packed_ice obsidian packed_ice - obsidian -
+Emerald Sword|Upgradable blade.|- emerald_block - iron_block diamond_sword iron_block - emerald_block -
+Void Staff|Channels magic from the End.|- blaze_powder ender_pearl - crying_obsidian blaze_powder crying_obsidian - -
+Tim the Enchanter|Summons a villager who upgrades gear.|experience_bottle experience_bottle experience_bottle glow_ink_sac enchanting_table glow_berries bookshelf bookshelf bookshelf
+Grimoire|Enchanted book with demonic magic.|experience_bottle experience_bottle experience_bottle diamond_sword writable_book trident magma_cream bow magma_cream
