@@ -1,1 +1,1 @@
-{"required":true,"package":"gg.pulsar","compatibilityLevel":"JAVA_21","client":["HoverAccess"]}
+{"required":true,"package":"gg.pulsar.mixin","compatibilityLevel":"JAVA_21","client":["HoverAccess"]}

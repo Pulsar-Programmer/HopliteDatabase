@@ -1,4 +1,4 @@
-package gg.pulsar;
+package gg.pulsar.mixin;
 
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.world.inventory.Slot;

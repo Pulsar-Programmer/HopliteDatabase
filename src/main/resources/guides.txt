@@ -1,0 +1,60 @@
+Aiglos|trident|The ability charges passively in 22s. Dealing damage also fills the meter. Check the live tooltip before committing a charge.
+Armadillo Detonator|armadillo_scute|Right-click to deploy explosive armadillos. Left-click to set them off together. Watch where they land before triggering them.
+Artemis Bow|bow|Homing shots benefit from bow enchantments. Look for a spyglass first. You need copper and an amethyst shard for it.
+Beehive Blaster|beehive|A fully drawn shot launches a beehive. Wait for the draw to finish before releasing.
+Ceramic Greataxe|diamond_axe|Sneak to locate suspicious sand or gravel. Collect different pottery sherds to power up the throw. Hold use and release to hit the first target in its path.
+Chrono Sword|clock|The time ability can return you to your starting position if you die during its window. Natural charge takes 65s. Choose a safe return point.
+Cloud Sword|feather|Grants extra movement speed. Its charge fills over 35s or faster through damage. Keep track of the meter when planning an escape.
+Corrupted Crossbow|crossbow|Poisons opponents. The effect excludes teammates. Watch the cooldown in the server tooltip.
+Creaking Staff|creaking_heart|Right-click to create a pale garden and summon a Creaking for 12s. Opponents can stop it by looking at it. Approach from a different angle.
+Crimson Chainsword|netherite_sword|Right-click to prime a bleeding strike. The blade rewards finishing low-health opponents. Natural charge takes 60s.
+Death Note|writable_book|A book-based legendary. Check its live lore for naming rules, valid targets and penalties before entering a name.
+Dragon Katana|diamond_sword|For the archived craft, look for a fire charge and netherite scrap. Leave two obsidian aside for the blade.
+Dragon Sceptre|dragon_breath|An older dragon-themed staff name. Check the Dragonflame Catalyst entry for the breath and crystal abilities.
+Dragonflame Catalyst|end_crystal|Hold use to spray dragon breath. Sneak and use to place a healing crystal. Stay close and keep a clear line of sight for healing and absorption.
+Eagle Eye Bow|bow|A ranged legendary. Check the captured bow tooltip for its targeting rules and draw requirements.
+Elder Eye of Possession|diamond_helmet|Sneak while watching a player for 2.5s to possess them for up to 12s. Hide your own body first. It stays vulnerable during possession.
+Emerald Blade|emerald|An upgradeable blade. Check the server menu for the current upgrade costs. The older Emerald Sword entry has an archived grid.
+Emerald Sword|emerald_block|The old grid needs two emerald blocks and two iron blocks. Trading in a village can supply the emeralds. See also Emerald Blade.
+Enderbow|ender_eye|The archived grid pairs a clock with an Eye of Ender. Save four gold ingots and redstone for the clock.
+Evoker Wand|totem_of_undying|Hold the wand until the charge finishes before activating its abilities. Check the aura details in its server lore.
+Excalibur|golden_sword|The ability builds charge over 60s. Damage adds to the same bar. Check the meter before using it.
+Freezing Chakram|blue_ice|A frost-themed throwable with multiple charges. Check the remaining uses before throwing again.
+Gerald the Sniffer|sniffer_egg|Summons a sniffer that walks around and digs up a random legendary. Leave room for Gerald to move and stay nearby for the drop.
+Ghastly Whistle|ghast_tear|Summons a Happy Ghast. Choose an open area so the mount has room to move.
+Golem Hammer|mace|Natural charge takes 40s. Damage speeds this up. Check the live tooltip for the current impact effect.
+Grimoire|enchanted_book|The archived craft needs a sword, bow and trident together. Keep all three and collect three XP bottles before assembling the book.
+Gruntilda|potion|A potion specialist whose effects include Oozing and Infestation. Inspect the potion tooltips before choosing one.
+Guardian Cannon|prismarine_shard|The recipe changed from sponge to an Elder Guardian Eye. Plan an ocean monument trip and verify the remaining ingredients on the server.
+Harpoon Launcher|crossbow|Fires a harpoon projectile. Keep a clear path between you and the target so the shot can travel.
+Headhunter's Chestpiece|diamond_chestplate|An armor legendary with an Enraged ability. Check the equipped item's lore for the current trigger and duration.
+Hellfire Halberd|blaze_rod|Hold use to rush forward for 9s with Speed IV and a fire trail. Water and freezing end the rush. Natural charge takes 44s.
+Horn of Winter|goat_horn|A winter-themed horn. Check the server tooltip for its active area and duration.
+Hypnosis Staff|blaze_rod|Controls mobs. Using the ability again on a hypnotized mob can heal it. Check which creatures are eligible on the server.
+Jim the Sorcerer|villager_spawn_egg|A summoned sorcerer. Check the server menu for available services and their costs.
+Kim the Transmuter|amethyst_shard|Offer an item for a chance at an upgrade. More valuable outcomes are riskier. Kim stops after three failed attempts.
+Lich Staff|packed_ice|A later recipe update allows any candle and replaces the archived obsidian with bones. Save bones when fighting skeletons.
+Magma Cannon|magma_block|A magma-themed ranged legendary. Check its live lore for firing and recharge requirements.
+Magma Club|magma_cream|A complete swing can ignite a target. Let the attack meter refill between swings.
+Midas Sword|golden_sword|Start by looking for an enchanted golden apple in structure loot. Reserve quartz, a diamond sword and a regular golden apple. Kills increase the blade's power.
+Mjolnir|diamond_axe|The thrown hammer returns to you. Its cooldown begins when it returns. Save an anvil and crying obsidian for the archived recipe.
+Phantom Longbow|bow|Also known as Phantom Bow. Check the server tooltip for its current projectile effects.
+Poseidon's Trident|trident|A trident legendary. Older guides may show lightning on melee hits. That effect was removed in a balance update.
+Pufferfish Cannon|pufferfish|Fish for two pufferfish and save TNT. The old recipe also requires two diamonds and four iron ingots.
+Ravager Horn|goat_horn|Calls a ravager. Leave room for it to reach the target and check the server lore for its lifetime.
+Reaper Scythe|diamond_hoe|Lifesteal restores health during combat. The archived craft requires two player heads, so save them instead of spending them on healing.
+Reinforced Elytra|elytra|A flight legendary with an explosive effect. Check the server tooltip for how to trigger it and when it recharges.
+Ribbit Reel|fishing_rod|A fishing rod with a pull effect. Check the live item lore for valid targets.
+Sakura Tessen|cherry_sapling|Melee hits build Petal Arc. Once charged, four swings launch petal blades. Moving faster improves their speed and damage.
+Sceptre of Arachne|cobweb|Holding it lets you move through webs. Sneak and attack to prime a throw that creates webs and summons cave spiders.
+Sculkweaver's Lantern|soul_lantern|Use to launch a lantern. It traps players around the landing point and summons mobs to help you inside.
+Shadow Blade|netherite_sword|The recipe switched from obsidian to coal blocks. Natural charge takes 42s and dealing damage helps fill the bar.
+Shrink Ray|spyglass|A size-changing legendary. Check the server lore for the current effect duration and valid targets.
+Sonic Crossbow|echo_shard|Search ancient cities for echo shards and disc fragments. Save a crossbow, two diamonds and gunpowder for the archived grid.
+Soul Gauntlet|soul_sand|Summons clones ahead of you. Face the direction where you want them to appear.
+Tim the Enchanter|enchanting_table|A later patch replaced the enchanting table in the old recipe with a portable villager. Check the server menu before spending diamonds.
+Vampire Sabre|netherite_sword|Find a Vampire's Tooth in a Manor. Melee hits heal you. Sneak and use to fly as a bat, avoiding sunlight. Use normally to prime Blood Siphon.
+Villager Wand|emerald|A villager-themed utility item. Check the server lore for available interactions and limits.
+Void Staff|ender_pearl|A later recipe revision replaced the obsidian with bones. Keep an ender pearl and blaze powder ready.
+War Pick|diamond_pickaxe|Mining can trigger an explosion across a 3 by 3 area. Leave room for the next opening and check for lava.
+Wither Sickles|wither_skeleton_skull|A wither-themed legendary. Check the server tooltip for its current attack effects and activation requirements.

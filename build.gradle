@@ -1,5 +1,5 @@
 plugins { id 'net.fabricmc.fabric-loom-remap' version '1.19.7' }
-version = '0.1.0'
+version = '0.2.0'
 group = 'gg.pulsar'
 dependencies {
  minecraft 'com.mojang:minecraft:1.21.11'
@@ -8,3 +8,26 @@ dependencies {
  modImplementation 'net.fabricmc.fabric-api:fabric-api:0.141.6+1.21.11'
 }
 java { toolchain.languageVersion = JavaLanguageVersion.of(21) }
+
+tasks.register('verifyCatalogue') {
+    def data = file('src/main/resources')
+    inputs.files(fileTree(data) { include '*.txt' })
+    doLast {
+        def rows = { String file, int fields ->
+            def lines = new File(data, file + '.txt').readLines('UTF-8').collect { it.split('[|]', -1) }
+            assert lines.every { it.size() == fields && it.every { field -> field.trim() } }
+            assert lines*.first().unique(false).size() == lines.size()
+            lines
+        }
+        def legends = rows('guides', 3)*.first()
+        def crafts = rows('crafts', 5)
+        assert legends.contains('Midas Sword')
+        assert crafts*.first().contains("Smelter's Pickaxe")
+        assert legends.intersect(crafts*.first()).empty
+        def validGrid = { it.split(' ').size() == 9 && it ==~ /[a-z0-9_ -]+/ }
+        assert rows('recipes', 3).every { legends.contains(it[0]) && validGrid(it[2]) }
+        assert crafts.every { it[2].isInteger() && (it[4] == '-' || validGrid(it[4])) }
+        assert rows('videos', 2).every { legends.contains(it[0]) && it[1] ==~ /[a-zA-Z0-9_-]{11}/ }
+    }
+}
+check.dependsOn verifyCatalogue

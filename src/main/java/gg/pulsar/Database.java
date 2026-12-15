@@ -1,4 +1,5 @@
 package gg.pulsar;
+import gg.pulsar.mixin.HoverAccess;
 
 import com.google.gson.*;
 import net.fabricmc.fabric.api.client.screen.v1.ScreenEvents;
@@ -26,7 +27,13 @@ public class Database implements ClientModInitializer {
         String info = "";
         ItemStack icon = ItemStack.EMPTY;
         List<ItemStack> grid = List.of();
-        boolean live;
+        boolean live, custom;
+        int limit;
+        String guide = "", video = "";
+        ItemStack symbol = ItemStack.EMPTY;
+        List<ItemStack> archive = List.of();
+
+        ItemStack display() { return icon.isEmpty() ? symbol : icon; }
     }
     private static final Path cache = FabricLoader.getInstance().getConfigDir().resolve("hoplite-database.json");
     private static final JsonObject saved = new JsonObject();
@@ -39,15 +46,43 @@ public class Database implements ClientModInitializer {
         } catch (IOException e) { throw new UncheckedIOException(e); }
     }
 
+    private ItemStack stack(String id) {
+        return id.equals("-") ? ItemStack.EMPTY : new ItemStack(BuiltInRegistries.ITEM.getValue(Identifier.withDefaultNamespace(id)));
+    }
+
+    private List<ItemStack> recipe(String ids) {
+        return Arrays.stream(ids.split(" ")).map(this::stack).toList();
+    }
+
     public void onInitializeClient() {
         var key = KeyBindingHelper.registerKeyBinding(new KeyMapping("key.hoplite_database.open",72,KeyMapping.Category.MISC));
-        for (String name : lines("legends.txt")) entries.put(name,new Entry());
+        for (String row : lines("guides.txt")) {
+            var fields = row.split("[|]");
+            Entry e = new Entry();
+            e.symbol = stack(fields[1]);
+            e.guide = fields[2];
+            entries.put(fields[0], e);
+        }
         for (String row : lines("recipes.txt")) {
-            var parts = row.split("[|]");
-            var entry = entries.get(parts[0]);
-            entry.info = parts[1];
-            entry.grid = Arrays.stream(parts[2].split(" ")).map(id -> id.equals("-") ? ItemStack.EMPTY :
-                new ItemStack(BuiltInRegistries.ITEM.getValue(Identifier.withDefaultNamespace(id)))).toList();
+            var fields = row.split("[|]");
+            var e = entries.get(fields[0]);
+            e.info = fields[1];
+            e.limit = 1;
+            e.archive = recipe(fields[2]);
+        }
+        for (String row : lines("crafts.txt")) {
+            var fields = row.split("[|]");
+            Entry e = new Entry();
+            e.custom = true;
+            e.symbol = stack(fields[1]);
+            e.limit = Integer.parseInt(fields[2]);
+            e.guide = fields[3];
+            if (!fields[4].equals("-")) e.archive = recipe(fields[4]);
+            entries.put(fields[0], e);
+        }
+        for (String row : lines("videos.txt")) {
+            var fields = row.split("[|]");
+            entries.get(fields[0]).video = fields[1];
         }
         ScreenEvents.AFTER_INIT.register((client,screen,width,height) -> {
             if (!(screen instanceof AbstractContainerScreen<?> container) || !(container.getMenu() instanceof ChestMenu menu)) return;
@@ -96,7 +131,11 @@ public class Database implements ClientModInitializer {
     }
 
     private void apply(String name,List<ItemStack> items) {
-        Entry entry = entries.computeIfAbsent(name,k -> new Entry());
+        Entry entry = entries.computeIfAbsent(name,k -> {
+            Entry extra = new Entry();
+            extra.custom = true;
+            return extra;
+        });
         entry.icon = items.getFirst();
         if (items.size()>1) {
             entry.grid = items.subList(1,items.size());
@@ -104,7 +143,7 @@ public class Database implements ClientModInitializer {
         }
     }
 
-    private static String clean(String s) {
+    static String clean(String s) {
         return s.toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9]","");
     }
 
@@ -117,7 +156,11 @@ public class Database implements ClientModInitializer {
     private void scan(Minecraft client,ChestMenu menu,ItemStack manual) {
         var slots = menu.slots.stream().limit(menu.getRowCount()*9).map(s -> s.getItem().copy()).toList();
         Map<String,ItemStack> matches = new HashMap<>();
-        if (manual!=null) matches.put(manual.getHoverName().getString().trim(),manual);
+        if (manual!=null) {
+            String label = manual.getHoverName().getString().trim();
+            String name = entries.keySet().stream().filter(n -> clean(n).equals(clean(label))).findFirst().orElse(label);
+            matches.put(name, manual);
+        }
         else for (var stack : slots) {
             if (stack.isEmpty()) continue;
             String label = clean(stack.getHoverName().getString());

@@ -1,0 +1,23 @@
+Light Apple|golden_apple|2|Turns four ingots and an apple into a golden apple. Save the rest of your gold for another heal.|- gold_ingot - gold_ingot apple gold_ingot - gold_ingot -
+Bundle|bundle|4|Groups small stacks in one inventory slot. Pack loose crafting ingredients before a long mining trip.|- leather - leather chest leather - leather -
+Light Anvil|anvil|4|Uses 15 iron ingots in total. Set one down near your enchanting setup to combine books and equipment.|iron_ingot iron_ingot iron_ingot - iron_block - iron_ingot iron_ingot iron_ingot
+Saddle|saddle|4|Lets you ride a tamed horse. Gather five leather and reserve one iron ingot before leaving the surface.|leather leather leather leather iron_ingot leather - - -
+Obsidian|obsidian|4|Combines lava and water in the crafting grid. Useful when you need obsidian before getting a diamond pickaxe.|lava_bucket water_bucket - - - - - - -
+Bottle o' Enchanting|experience_bottle|4|Produces eight bottles of experience. Gather sand for glass and save spare lapis while mining.|lapis_lazuli lapis_lazuli lapis_lazuli lapis_lazuli glass_bottle lapis_lazuli lapis_lazuli lapis_lazuli lapis_lazuli
+Bundled Arrows|arrow|4|Produces 20 arrows. Collect feathers on the surface and mine gravel for flint before crafting.|flint flint flint stick stick stick feather feather feather
+Smelter's Pickaxe|iron_pickaxe|4|Smelts ores as you mine. Keep your first three pieces of raw iron and two coal unprocessed so you can make it early.|raw_iron raw_iron raw_iron coal stick coal - stick -
+Lumberjack's Axe|iron_axe|4|Fells most trees in a single swing. Save a piece of flint when collecting gravel and bring three ingots.|iron_ingot iron_ingot flint iron_ingot stick - - stick -
+Shortsword|iron_sword|1|Upgrades an iron sword with copper. Mine eight copper ingots worth while collecting your first iron.|copper_ingot copper_ingot copper_ingot copper_ingot iron_sword copper_ingot copper_ingot copper_ingot copper_ingot
+Shortbow|bow|1|An early bow upgrade. Bring string for a bow and reserve eight copper ingots for the outer ring.|copper_ingot copper_ingot copper_ingot copper_ingot bow copper_ingot copper_ingot copper_ingot copper_ingot
+Lucky Rod|fishing_rod|1|Speeds up fishing and improves catches. Look for salmon and cod and bring shears for seagrass.|seagrass salmon seagrass cod fishing_rod cod seagrass salmon seagrass
+Trident|trident|1|A throwable melee option. Reserve two diamonds and three quartz to craft one without hunting drowned.|- quartz quartz - diamond quartz diamond - -
+Totem of Undying|totem_of_undying|1|Hold it in either hand to survive a lethal hit. Save four gold ingots and a ghast tear.|- gold_ingot - gold_ingot ghast_tear gold_ingot - gold_ingot -
+Golden Head|player_head|4|Turns a fallen player's head into healing. Reserve eight gold ingots before your next fight.|gold_ingot gold_ingot gold_ingot gold_ingot player_head gold_ingot gold_ingot gold_ingot gold_ingot
+Ares Blessing|gold_nugget|4|Trades a player head for a random reward. Save eight redstone dust and weigh the reward against Golden Head healing.|redstone redstone redstone redstone player_head redstone redstone redstone redstone
+Tracker Pack|bone|2|Calls tracking wolves. Keep four bones and craft a compass from iron and redstone.|- bone - bone compass bone - bone -
+Nether Reactor Core|obsidian|1|Transforms the surrounding terrain into a Nether area. Plan space around the activation point. Verify the blue blocks in-game.|blue_stained_glass obsidian blue_stained_glass blue_stained_glass gunpowder blue_stained_glass blue_stained_glass obsidian blue_stained_glass
+Light Netherite Sword|netherite_sword|0|A lighter netherite sword used as the base for several legendaries. Check the live recipe before upgrading.|-
+Fountain of Fate|water_bucket|0|A former legendary reclassified as a utility craft. Placing it can either heal or harm nearby players. Keep an escape route open.|-
+Barbed Rod|fishing_rod|0|A limited-use rod with extra knockback in water. It can no longer be used to boost yourself.|-
+Bandit Leggings|iron_leggings|0|A custom armor piece with iron leggings as its base. Check its server tooltip for bonuses.|-
+Cowboy Boots|leather_boots|0|Improves mounted speed. Pair with a saddle and a tamed horse.|-

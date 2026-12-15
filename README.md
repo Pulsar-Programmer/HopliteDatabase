@@ -1,23 +1,28 @@
 # Hoplite Database
 
-An unofficial client-side Fabric reference for Hoplite. Press **H** in game and search by legendary name, archived description or ingredient. Use the arrows to browse and hover over items for Minecraft tooltips.
+An unofficial client-side Fabric guide for Minecraft Java 1.21.11. Install [Fabric API](https://modrinth.com/mod/fabric-api) and the [0.2.0 JAR](https://github.com/Pulsar-Programmer/HopliteDatabase/releases/tag/v0.2.0) in your mods folder with Fabric Loader 0.19.5 or later and Java 21. Remove the old 0.1.0 JAR, which has a startup bug.
 
-## Install
+## Browse
 
-Use Minecraft Java 1.21.11, Java 21, Fabric Loader 0.19.5 or later and [Fabric API](https://modrinth.com/mod/fabric-api) for 1.21.11. Put the [release JAR](https://github.com/Pulsar-Programmer/HopliteDatabase/releases/tag/v0.1.0) and Fabric API in your mods folder. Accept Hoplite's server resource pack for custom visuals. You can rebind H in Controls.
+Press **H** in a world. Choose **Legendaries** or **Custom Crafts**, switch between Grid and List, and search by name, effect or ingredient. Try “Midas”, “smelters” or “raw iron”. Click an entry to open it. Escape or Back returns to your search.
 
-## What is included
+- **Overview** includes available mechanics, planning tips and historical craft limits. The guide spans different rotations, older names and removed crafts. Some entries have only brief notes.
+- **Recipe** shows a historical crafting diagram when available. Hover each slot for its ingredient. If you saved a live menu, switch between it and the archive.
+- **Server lore** displays the tooltip from a captured item. Without a capture, catalogue icons are vanilla reference items. Custom models require the active Hoplite pack and a server item with model data.
+- **Watch gameplay** opens a linked video. **Find rush guides** and **Find gameplay** open item-specific YouTube searches. Minecraft asks before opening a link.
 
-This early build has 56 searchable names including historical entries, with 13 archived crafting grids and short descriptions. The remaining entries need in-game data. Recipes were transcribed from [Hoplite's published diagrams](https://www.hoplite.gg/recipes/recipe-midas.png). Similar-looking ingredients and server-specific variants can be ambiguous. Check the live menu before crafting. The name index draws on [LegendWatch](https://github.com/0utsights/LegendWatch).
+The catalogue has 60 legendary names, 23 custom crafts, 31 archived recipes and seven direct video links. It is incomplete. Recipes, limits, balance and availability may differ from live games.
 
-## Collect live entries
+## Capture
 
-On hoplite.gg or its subdomains, open the server recipe browser and view a recipe for at least half a second. The mod looks for chest menus with English crafting, legendary or recipe titles or a known item name. It records matching item stacks and saves the top menu when a single known legendary is recognized. This heuristic can miss decorated names or save the wrong page.
+On hoplite.gg or its subdomains, view a chest-style recipe for at least half a second. The mod looks for English recipe, craft or legendary menu titles or a known item name. A single recognized item can trigger a full top-menu snapshot. Matching can miss decorated names or mistake an ingredient for the output.
 
-**Shift + H** while hovering over the result in a Hoplite chest menu manually captures that menu under the result's display name, even for an unknown legendary. Hover the saved result to read the lore provided by the server. Server model components are preserved. The active resource pack supplies the models. No pack files are bundled. Items may look different when disconnected.
+Hover the result and press **Shift + H** to capture the menu manually. Unknown names go into Custom Crafts. Snapshots include all top menu slots and their metadata. Keep the cache private. Delete `config/hoplite-database.json` with Minecraft closed to reset. No pack files are bundled. The mod sends no commands or automated clicks. Live capture and model rendering remain unverified.
 
-Snapshots include all top menu slots and their item metadata. Keep the cache private. Delete `config/hoplite-database.json` with Minecraft closed to reset. The mod sends no commands or automated clicks. Live menu recognition and rendering still need testing on Hoplite.
+## Sources
+
+The historical grids were transcribed from Hoplite's diagrams, including [Midas Sword](https://www.hoplite.gg/recipes/recipe-midas.png) and [Smelter's Pickaxe](https://www.hoplite.gg/recipes/recipe-smelters-pickaxe.png). Similar-looking ingredients can be ambiguous. The name index draws on [LegendWatch](https://github.com/0utsights/LegendWatch). Mechanics and changes draw on Hoplite's [2023 notes](https://www.hoplite.gg/news/patchnotes1.0.0), [November 2024](https://www.hoplite.gg/news/patch-notes-nov-16th-2024), [November 2025](https://www.hoplite.gg/news/patch-notes-nov-29th-2025), [May 2026](https://www.hoplite.gg/news/patch-notes-may-22nd-2026) and [OG update](https://www.hoplite.gg/news/og-hoplite-battle-royale-update).
 
 ## Build
 
-Run `./gradlew build` with JDK 21 available. The remapped JAR is in `build/libs`.
+Run `./gradlew build` with JDK 21 available. This checks catalogue references, categories and grid sizes before producing the remapped JAR in `build/libs`.
